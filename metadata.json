@@ -1,0 +1,6 @@
+{
+  "name": "Contently",
+  "description": "Platform manajemen konten digital untuk mengelola ide, pembuatan, revisi, penjadwalan kalender, dan analitik publikasi konten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
